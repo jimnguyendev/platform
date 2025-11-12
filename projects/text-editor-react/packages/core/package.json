@@ -1,0 +1,32 @@
+{
+  "name": "@text-editor/core",
+  "version": "1.0.0",
+  "description": "Core types and interfaces for text editor",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "clean": "rm -rf dist *.tsbuildinfo",
+    "lint": "eslint src"
+  },
+  "devDependencies": {
+    "tsup": "^8.2.4",
+    "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "@tiptap/core": "^2.11.7",
+    "@tiptap/pm": "^2.11.7"
+  }
+}

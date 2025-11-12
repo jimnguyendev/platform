@@ -1,0 +1,14 @@
+{
+  "name": "@text-editor/themes",
+  "version": "1.0.0",
+  "description": "Styles and themes for text editor",
+  "main": "./dist/index.css",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "cp src/*.css dist/",
+    "dev": "npm run build",
+    "clean": "rm -rf dist"
+  }
+}
